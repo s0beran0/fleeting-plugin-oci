@@ -1,0 +1,6 @@
+# Binaries
+fleeting-plugin-oci
+*.exe
+
+# Go
+vendor/
